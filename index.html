@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="video-background">
+  <iframe id="bgVideo"
+    src="https://www.youtube.com/embed/PoIpnlOvZ7I?autoplay=1&mute=1&controls=0&loop=1&playlist=PoIpnlOvZ7I&playsinline=1"
+    frameborder="0"
+    allow="autoplay; fullscreen">
+  </iframe>
+</div>
+
+<div class="overlay"></div>
+
+<div class="floating-shapes">
+  <div class="shape">V</div>
+  <div class="shape">I</div>
+  <div class="shape">O</div>
+  <div class="shape">L</div>
+  <div class="shape">E</div>
+  <div class="shape">T</div>
+</div>
+
+<div class="container">
+
+  <section class="hero">
+    <h1>Violet's Vault</h1>
+    <div class="title-underline"></div>
+  </section>
+
+  <!-- LINKS -->
+  <div class="section">
+    <h2 class="section-title" onclick="toggleSection('linksContent')">My Links</h2>
+    <div id="linksContent" class="section-content">
+
+      <a href="https://youtube.com/@violetvision-v?si=p16UbvlPJVHdcpqU"
+         target="_blank" class="main-btn">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png">
+        YouTube
+      </a>
+      <p class="desc">See my YouTube videos about Gorilla Tag and more</p>
+
+      <a href="https://www.behance.net/violetv6"
+         target="_blank" class="main-btn">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145799.png">
+        Behance
+      </a>
+      <p class="desc">See my thumbnails and maybe even purchase one</p>
+
+      <a href="https://drive.google.com/drive/folders/1Z4Gfqh9TwFaG8qpuudBxecKnxi5hvBwo?usp=sharing"
+         target="_blank" class="main-btn">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Google_Drive_logo.png">
+        Editing Pack
+      </a>
+      <p class="desc">Free editing pack with assets to improve your editing</p>
+
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section">
+    <h2 class="section-title" onclick="toggleSection('contactContent')">Contact</h2>
+    <div id="contactContent" class="section-content">
+
+      <button class="icon-btn" onclick="toggleDropdown('gmailBox')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/512px-Gmail_icon_%282020%29.svg.png">
+      </button>
+      <div id="gmailBox" class="dropdown">
+        <strong>Phoenix336neo@gmail.com</strong>
+        <p>
+          Feel free to email me about new content, collabs,
+          or anything else!
+        </p>
+      </div>
+
+      <button class="icon-btn" onclick="toggleDropdown('discordBox')">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/018/930/718/small_2x/discord-logo-discord-icon-transparent-free-png.png">
+      </button>
+      <div id="discordBox" class="dropdown">
+        <strong>Violetduskfr</strong> is my Discord username.
+        <p>
+          Feel free to DM me for collabs or questions.
+          This is the easiest way to reach me.
+        </p>
+        <a href="https://discord.gg/tUv5q7Abt" target="_blank">
+          Join my Discord
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="section">
+    <h2 class="section-title" onclick="toggleSection('aboutContent')">About Me</h2>
+    <div id="aboutContent" class="section-content">
+      <button id="aboutBtn">Wanna know more about me?</button>
+      <p id="aboutText"></p>
+    </div>
+  </div>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
